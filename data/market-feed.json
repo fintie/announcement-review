@@ -1,20 +1,76 @@
 {
-  "updated_at": "2026-11-28T18:26:51.897279+00:00",
+  "updated_at": "2026-11-28T23:49:25.178625+00:00",
   "window_hours": 24,
   "items": [
     {
       "source": "AFR",
       "via": "Google News index",
-      "title": "Market Announcement - AFR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaW5CX2RWZGRFQlUzOVJROU5ZdkZOOEd0b0N6R0VFOGE0ZHY3WUxfYTFHdDhTcWFvZHBKNGlTZVZnbFFxVmVqM0plMnJFUWxsMkplMzNKRFBqTTBWSEFvcm9VWkNpT0drZmU0WUtCZ1k3bWVrdldxQVNPV05XOTJjdGJxeDhJaUtNN3RwR2Iycw?oc=5",
-      "published": "2026-11-28T09:05:37+00:00"
+      "title": "Europe | Latest News & Analysis | The Australian Financial Review - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HYzdwbTVpbkV0YXJnU3N0MTk3MFVUVjVoU2h0U0FYNTNYaWtNRjZjUUlYeUxvM0t2NHlzVkM3Rm5RQ0dZVmlV?oc=5",
+      "published": "2026-11-28T22:38:05+00:00"
+    },
+    {
+      "source": "ASX",
+      "via": "Google News index",
+      "title": "Market Sentiment Around Loss-Making Provaris Energy Ltd (ASX:PV1) - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPczdwclNwQWJIUWFHUVpZUUt4dVAxRzR5bnZYRUpHeFVUMnVJd1RfeXlWQjBtNzV4Sy1xdzNzV2cwWU54VWlJQUdEWEgyZHBFQ2JyU3VqSjd4VVlSOTJkOFJFN05nN2NNeXhiR0I5MGR1VWFDYWhxOXhCNjVQV2ZGczVZY2R0TnVOTE02MlRmN0llQXAtaksyNTRBeTRfc1p2Y3o3VElnd1ZIUnRfdkJUVnBpSjNvakdrbXNweWotekFYNVA2bldjVjZhSlFxamFJT3cw0gHYAUFVX3lxTE0xWVcwVW53WS1KeUM1RmRlZUVGWWJLc183S1owaExIYnJteTN2elA5M2V2UkpOQXJXMDFibGFFeHU2NkxPUUxXYURpYnRGRmFxQU9iZHJuMF9HbG5sb0IwU2drZm90ZjJpU09zQnlOY3NvdWZlSU9UTHYyeEl4cTVqdzkwVUFtNm44THRNTGt0RGRpeFJPaHp2TkJnNm1qVGNmWEZJYXREZ1J5TEkwRkdwTEd4bEJER0NhVU5hS2FBSUt5QUtTQ3BuN2k0VkN0aVI5THZ6blVfUA?oc=5",
+      "published": "2026-11-28T22:31:55+00:00"
     },
     {
       "source": "AFR",
       "via": "Google News index",
-      "title": "Market Announcement - AFR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONEpOWFBLdVo3SHhHdm9nX0kwcjlLVGpSTEdydDB0TWhmb2w4a1QyQVJwb3ppdjlLOF9Uc1RZQkVkWHU4dk9PdjgzS2hjNE5HdkJkTlFNMHFiOGxRRkFJUjNHOFBiOTFITjJ4dlJ6WFFJVmE3Y1hXNHFLTG03bTQ0ZmVkQU55bVNNVGluZ1JOTQ?oc=5",
-      "published": "2026-11-28T09:05:37+00:00"
+      "title": "Opinion | Latest News & Analysis | The Australian Financial Review - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9JbW9iejJNMDc2UzRYekVoYjVMOUxvWUhuTU1JNXZNRkpOV0FSSkRXYUJINFhid0tWZHVOb1ZubEw?oc=5",
+      "published": "2026-11-28T22:22:03+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Lynas needs a new CEO. Deals and delays are not helping - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnlZajJ3WmF0cmtoZ2VfbUJkTFhVbjljU0ZLRmJzaGV1NDhzeThfdFhOajl6SHFWWFpDd2lvUlFjZ0padHhPUk40TF9POUpqdkJybks0S1Y1RXA0UXpVMjNlWnpVQXpWTUtpcWc3QzdGZVVNWGJGbUotUmVRQ0ZNaGNQWFZxZzAyN1dsSk1kclJHYnhVOUhVMEpvSG0yNzVzeWhqb3RxeTFBb2tnUWpKYU0xOA?oc=5",
+      "published": "2026-11-28T22:00:00+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "A powerful recovery in the equity market comes down to one thing - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUF1WjZFN3A1NklRcDNkZVdXeE5IR1dUR2pvMFRUTk9VeHBXRWJLeHFrNmgxRzN0Um9DaVpFRG84eXg1MGtaV3hJUzBpMTJuNWM3a2RWZHg4SzlESGliRlNVMkEyckhYb2l1S1FBdWJXV0xFdWpmQXVGZ0Zoamt5dC0welZTd2hfd3FGSW1OaW52Z0dmVlJmeVV2TFlTQl9kUlJ4dTNKOEpOMm15WXRaNnVSRVYtWWJfM3FCSmhoc0s?oc=5",
+      "published": "2026-11-28T22:00:00+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "2 ASX blue-chip shares offering dividend yields above 5% - The Motley Fool Australia",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZTg1VWxVTy12SmZnUG5NQ1BtNGEtMVluRFVhd2JYd0VuRzQ2Sms5YUNJZEg5M0xUb0ZNalJGVEx0R1EyS2pJRnZIRmJJcTk0WHRDTktIZHdsbnQ1ZGhfVHBJUUpGcUdSNE5lZ1daTkFFdjJLTjd3OFNTRW1SR3JrV1hCY3JqbU92cVhudnh4NUFsZGlJY0E?oc=5",
+      "published": "2026-11-28T22:00:00+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Topic | Regulation | Australian Financial Review - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JUVJTN0lUR0Znd0MtNmNiVDliT3o3WTEtdnFvNUdGUGFJWDY0c1FsbkV5d1ZmZUJUZG1xRDZFTDRwbzUyREJJSkJBZE0yaXJ2SkE?oc=5",
+      "published": "2026-11-28T21:09:42+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "Ortus Minerals (ASX:ORT) - Stock Analysis - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXpaeVhZa3hLUWthVnEyajJ4SVdsVW5VTjVRQ1NwbG1WUm5fbEdLOUwzeXBQeGJ3R2JseTRZVHpwZE9nYm1QV0JKSzFGN05vUGZsOG0xY25HZXduT1o3N1ExakJZQzFlakUxQ3RPbFRJcW0ybk9odUR0RU1rbVBTXy1pWlA?oc=5",
+      "published": "2026-11-28T16:34:46+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Victoria State Election Results 2026 | Latest Victoria Election results, live tracker, news headlines, updates and more - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aMlZNTFJZUjRTN3EwMk93V1RURzB3NUJJQXVOT0lzeGoxd3plVjdVbFgzcTcxMWVPQTVQZ0p1RHEzZUFYcHltSFRpOXFFbThwdU9oUGZWeXluUF9DYVlKLWtDRVQ?oc=5",
+      "published": "2026-11-28T12:45:00+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "KTEK Aerosystems (ASX:KTK) - Stock Analysis - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNlJ5OUhZbW8wb2s0aVZTZ2dvVU9VWm9GejF3UjdpYzkyNmZmYjBXaDRzdU5CV2FLUDZKMUEzUGZsd2Z1ZVBfRVZWb0VobGxCX3lFeDhmQ0xEV3pwWERWZWlBZjBWa2U4enhuQXZQLXUySzlNeURnSlVtcnd0Yms1NnQ1RQ?oc=5",
+      "published": "2026-11-28T09:45:27+00:00"
     },
     {
       "source": "AFR",
@@ -26,51 +82,9 @@
     {
       "source": "AFR",
       "via": "Google News index",
-      "title": "Market Announcement - AFR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOF9DZWl6TFc2TktTMXdrTFF6MDhDaGVWWkh6OWw0aWI0bE55MTVaaDFnd0FISk1HVzUwdkZ2eUZVZ0JVZlhLNm1mclRMT0xpZlhFaV9qdDVINHhsWmxjeDhuTmJtVlJvS0w1NWxiRVFLblc3dDVFeVp4c2JVV2VfNklVNk50SGo4QVdpTE5SQQ?oc=5",
-      "published": "2026-11-28T06:53:16+00:00"
-    },
-    {
-      "source": "AFR",
-      "via": "Google News index",
-      "title": "Appendix 2A - Application for quotation of securities - AFR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSE5UT2ZiWG14Q0ItTFVWcWxid3o5VUt2b012bU9kUVR2X2NvdzZ1SGlnMnhzVXJKN0xaR3pxdVZlYVphTjlQVGt5R0YyV1BlZUt2WTFSZ2ROWC1TRmtXSnJOLTdPb2h5bFgtaVdKMWdzSmZNejNzRE9wR09GU1pMTC05UDNISlZaVUFkcUVKZw?oc=5",
-      "published": "2026-11-28T06:53:16+00:00"
-    },
-    {
-      "source": "AFR",
-      "via": "Google News index",
       "title": "27 November 2026 ASX Limited 10th Floor, 20 Bridge Street SYDNEY NSW 2000 Dear Sir/Madam, CHAIRMAN’S ADDRESS TO ANNUAL GE - AFR",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQzRJRHlob3Nkc0RldzEyQlFZaC1xYmdMTzFLWXNleE1JMWVRZ0ZLRGJZUmNxUTdIcmZpbExSN3htSnItRWhRbVNLMFdTUi1aTms2TEVPQTBQOFVHV3BtelBFS2xBNzBUR2xSZkYyRFNRMVZ6X3hWX0JyNnpzUkl4MHFRaXBaWVVrY0J4VFg3QQ?oc=5",
       "published": "2026-11-28T02:52:15+00:00"
-    },
-    {
-      "source": "News",
-      "via": "Google News index",
-      "title": "JB Hi-Fi (ASX:JBH) Shares Could Trade Below Fair Value Today - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObTJCSmM0WDlwTVBVaTkxWmhWTGN2UHNJWlFUQzhMVmhuc2lEbFpjU2IxX01JR19BWmdjRkhtVl9NaXc3em5KZnAxbmRSaTBrZV9DcjB3UXdKajhWUjFnbkNxdVVZOEtGVEw0YllTZWcwR2s5Q1ZHNC1yUHZ3LWd3VnZsNi15dGZldHlERGI3RlJjbzBSRXYxR1B4d21wbDNIX2VjNHV0MnZyYkpwVDhSZGJ1b2VINDduMXEzdlNHNGRGZzA?oc=5",
-      "published": "2026-11-27T22:11:14+00:00"
-    },
-    {
-      "source": "ASX",
-      "via": "Google News index",
-      "title": "5 Biggest ASX Oil and Gas Stocks in 2026 - Investing News Network",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5NUFOOVZJRHY5WWNMTzFLZ2dseS1kU2oteEMtNlpIbkY1aGJxMWFJbFBrSlBTTUFVLTlYMXlPYU5ycXVtRlhzWGN5VGZBaGRZSjg3am14TGdHSzJSQVJPUlo4VQ?oc=5",
-      "published": "2026-11-27T21:50:00+00:00"
-    },
-    {
-      "source": "News",
-      "via": "Google News index",
-      "title": "Could Telix Pharmaceuticals become Australia's next CSL? - The Motley Fool Australia",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUpvSU9FZ2VzUERrc0tSZk1NampRczQ1YTVmZVA1UkVuM1UtRkZJWFRJbTBGZk5iRXNjb2lhVTlkbm82TVdHN2tqQ2xJZ1ZTZ3E0ZDllSHR3Nld0NFVoQ2QxSHkweVpJbVZidFRTT1BtTURNX0FneTR0bGw3dHczbHZXTHBObGpYWnRTWTQzTDhSZGt0?oc=5",
-      "published": "2026-11-27T20:30:00+00:00"
-    },
-    {
-      "source": "AFR",
-      "via": "Google News index",
-      "title": "Wall Street rallies on tech at end of chaotic week - AFR",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVV9mTUN1Z2l3TFN4WXN5cThfTDFJRVZZMm5GTml4cERxbUFVSVFMMzRkV2VMem01di03TmpVOU5QOWVrZnl2RjZBMEdGMTBvcEdCdi1oMldhVVNadVd1M0ZhTzNTc0ZRRHh1ZGxlcUlYaUNkNXhTdDVyTFZHck91VHBJSDdIWVZ3NTN2a2dSd3hzdmV3QmNkN0U5X0ltOEZyeEhIYzE3bzlycGpld3c?oc=5",
-      "published": "2026-11-27T18:47:00+00:00"
     }
   ],
   "source_errors": [
@@ -88,17 +102,17 @@
     {
       "source": "AFR",
       "via": "Google News index",
-      "count": 100
+      "count": 64
     },
     {
       "source": "ASX",
       "via": "Google News index",
-      "count": 30
+      "count": 28
     },
     {
       "source": "News",
       "via": "Google News index",
-      "count": 28
+      "count": 50
     }
   ],
   "note": "Public RSS/index links only; not an official licensed ASX/AFR feed. Titles are not verified facts."

@@ -1,7 +1,28 @@
 {
-  "updated_at": "2026-12-05T16:38:16.197330+00:00",
+  "updated_at": "2026-12-05T22:48:21.735422+00:00",
   "window_hours": 24,
   "items": [
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Nvidia’s filing delay shows chipmaker’s ‘material weaknesses’ - AFR",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWdubWVIQm53X21aWGxNV1U5VXpiR0NPYkFUNUZBNnQ2WTdYbldsazFlSE5ROHphRmJwbEx3ZVI4WV9PNGVZYjE0Q2VqbEpYaEhZeFRCeHBONGJJdXBLVlZPaWx6Ykc4M3JrRFI5MGFjWE9KdWZ6SENJVjlKcmw0ZXZ1am1HVkViY29tcm9tXzM3UWRCaVVvWmM5U0tnSlU4Zi14bXl2TFRTMzUxSlRYeUV1LVpSdw?oc=5",
+      "published": "2026-12-05T22:40:00+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "AI euphoria is over, but there’s money to be made in the next phase - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWRSeVczQklpa3ZMTEFhY294Rmt2bmdrOVJyOEtZc0pCZ1RvTWg5ZTNxbFFUOE9uMjJ2RWVTeFk3TGtXZG5NV3NSNU4yb2htV2p1UzBGVng4dTdINmx5YW1sOFhEcE15TGJHZEstRkJGbHhqaVBXbkdRbTJ4Nk91MEpPREZmOUFyY2NEQjY3akJ2NmNGSHB6N091enJlZWNyaXhYTjNnRzcycC1nTTJOWUQwMXlqci16eXpFLXdsVDZPUTg?oc=5",
+      "published": "2026-12-05T21:59:00+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "This Chinese EV-maker has taken over Aussie roads – here’s why - AFR",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWVRyQ1F3RjQ2MU9pdUpxWjdMbmVDZ2VJbWhNakpRaXZqY0NmMVgxUk9OUzl0UndhTEpsWENkMnRnSVpsQTZudWIzMTRrNHJJTXNYZFh3eW5wRXlMemxOcTRrZHpFbElhdHMxLWdMQ3ZNTS01Y2JHLU9rWXFGREJOWEZvaDRqdlBVenRaeWZMUVV5aGttc3dIS21PWW1xX0ZmRFF2WEd2bjBrYVlkV0VWWXpBNElkR2Q1YjVrRlhFVDE5Nms4MVk0dmo5VjJWUQ?oc=5",
+      "published": "2026-12-05T18:00:00+00:00"
+    },
     {
       "source": "ASX",
       "via": "Google News index",
@@ -10,11 +31,39 @@
       "published": "2026-12-05T13:00:00+00:00"
     },
     {
+      "source": "ASX",
+      "via": "Google News index",
+      "title": "Euroz Hartleys Group (ASX:EZL) Returns Capital After Completing Its BMO Sale - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRV8zMWRqRkx1Y3FscU4yWG1hcTNVRjVRZmNnd1ltUjZ1LWVzT09VaW5iWUdFSzA0VVA5dThRRHZNYWJyNzFjZjBtb09jank2ZEtwM0xva1lXNVIwUkY3NUVZUVB5ZldIcmFicmoyM1pESzhYdDh1OE9aNDNJUUVraU1ma0U0bnVVRUI3UXc4NG81QU9SUjVQMzdzTzlyY1d2YTFzS1FkM2FWMjBQY0tkUQ?oc=5",
+      "published": "2026-12-05T13:00:00+00:00"
+    },
+    {
       "source": "News",
       "via": "Google News index",
       "title": "Whitefield Industrials (ASX:WHF) Puts Its Quarterly Dividend Schedule to Work - Kalkine",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYXhHNjJXWEJia1A4X0NlQ3B5WW1HaF9ZU2Z2WmdReVAzdVZoaFdnTlgyZ0QtMmZQNXZWU2pBakV5R3ZjSmJlSWxNZFdrSVloR1I3TzV3c3NyQTFlUVBMSlVTelEzQlZyQjRmc1lDQmdrNzlXdDNfLUFfWUE2WUwxUXhSOHRfNmhvdFQxQlUwbDh2c0xDV2h6ODNzZ2syNTNEWTlwdjgyZ1RtTEtQNC1QTlNPRHdMc3lnSHc?oc=5",
       "published": "2026-12-05T13:00:00+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "Spheria Emerging Companies (ASX:SEC) Links Monthly Dividends to Smaller-Company Asset Backing - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU3o3cVBDZHZOSEd3aWt1S3BlRmduWng2WEVmWDMwblMwa2xlcGtxUTMxeTFnX1YycGRabXJMUlk2X0tLNldycFNZLVBjLTMtQ1VYOC1wWWFPaEdlVl9WZ0N1VTRtRlZOS2tzNm82NzB3VTRVaUY0UVQ4M0dHeU9ZeWhsZXBEOFNXcEREYnltM3FZVDdrX3VJZWk5endQeTRiYU1FNjJIcS1XelNZSU1CYkRyaEh3ekZfUU40clZPaFFwTk1paEREbFQ5ZGNHMy0w?oc=5",
+      "published": "2026-12-05T13:00:00+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "KTEK Aerosystems (ASX:KTK) - Stock Analysis - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNlJ5OUhZbW8wb2s0aVZTZ2dvVU9VWm9GejF3UjdpYzkyNmZmYjBXaDRzdU5CV2FLUDZKMUEzUGZsd2Z1ZVBfRVZWb0VobGxCX3lFeDhmQ0xEV3pwWERWZWlBZjBWa2U4enhuQXZQLXUySzlNeURnSlVtcnd0Yms1NnQ1RQ?oc=5",
+      "published": "2026-12-05T12:28:30+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "Zip Co Limited (ZIP.AX) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EbjhQQ2R5TGF2TFpQdjcyd2tKWEdVQlRnUHdlX0oycS1fRHYyaEpvbUJXdU42elpPYkhxQlZXLVVlSHdQNmE1bGRrSzNISU1FRVBrWQ?oc=5",
+      "published": "2026-12-05T06:50:47+00:00"
     },
     {
       "source": "News",
@@ -29,48 +78,6 @@
       "title": "Nvidia delays quarterly report, says PwC audit no longer reliable - AFR",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcVF0MTg5Z1BaMF9CVmF2UWE5S1YyOFRERUZrWEswcGYtVGRJV0NFdjZkanhsZDE1UGNZdnJ2eG5GMFBOR0Z3ZU9ocmJudkctX0swZkV3WEdiVEhwQTVEZUxlUU5zNDlsemx3VThSX2xfUFhRZTlfWjZoR0F5T1dPdFRYYUF2MElsQ0Z0djZlSzBSOVdJNnE2emhaUGVuQ0g1SmIxYVQ1eHZIOGc1RFRJNk9iWEt6NTBNWk9EWg?oc=5",
       "published": "2026-12-05T01:26:00+00:00"
-    },
-    {
-      "source": "News",
-      "via": "Google News index",
-      "title": "Murray Cod Australia Independent Non-Executive Chairman Acquires 5.6% More Stock - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUExrRjY1bGEzRVhVbFkzQWRoY3FIbF9INlF2ZTFwVW9KYzh4QkVmWXhONmtTNUlleEZ0YlFvZW9uZDNtLVQzaTg5WF9ROGthbm0wQkFaYm9oTkpKc25DSFZEM1BCUkdfLVB5aTdPWWNMV21QQjJFdkFBbXlwOWtTR0tWbk15ZnVnZjM4c2JZNlludHp6WmVQWXdxVUZ3R2paaEcxZUxGZFBEYzdWQ282UXRUOVRWeXZNbXFQR0hCbjF4RTRQQnNzRTlIRkQybHY2WU1BNTE1WF9IVlNVR241STEzUFpGb1RfUVB5eVVR0gHzAUFVX3lxTE85SFc4WDctWTI5WmFEY29lU093a2JNSWs3XzJDRU44MUU5N0x2azZQaWFtYnc4cy1yWGRjdW95NTFxZU55ZkYtbGJoR05ySUdjbnlOcW9WalNDa3VwaFRjSndHVU5Dd3JzUjFWbTFvOS0xam40NHVYRk04TVBWVlMxamdQNkFEOXZsYW1sUkx4aGs2Y1RHaWNtQVNqeTVfQ2RkamxTa3ZLSGpncWo1MmJleXpaVnpOMFNoaW9veEowcGlVX19DMWtKMDB5YVVLbkFlYmN1MlNhSWlLajltNVBNNFR3TmtzdTBjMk9iMHI1SGdOUQ?oc=5",
-      "published": "2026-12-04T20:21:57+00:00"
-    },
-    {
-      "source": "AFR",
-      "via": "Google News index",
-      "title": "Companies urged to bring forward cyber overhauls as AI threats grow - AFR",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWmFrQjZ0YTJHRzUwVC1xODd5eFNnaDVaWW8wcFVaSnp3bUhrR1JjdVhLSWlISWIzdXdFLW9tUVVmVUNhWFF4QWp2dC1wRWRxTEs3dzFINlpVWTJEcWQ3bU0wcERuWEhzZWltVm5RWXRHNFZfQ2kzeFdkaDNKVmVsUWtEWllXMk9uVDI4MXBteEQ5NUtQcUUxV0g0Z0ZueXBObGswTE82aFhIZG5PYnZFMk02MXM?oc=5",
-      "published": "2026-12-04T20:16:00+00:00"
-    },
-    {
-      "source": "ASX",
-      "via": "Google News index",
-      "title": "What Does Fitzroy River Corporation's (ASX:FZR) Royalty Sale Mean for Its Portfolio? - Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbno5ZmxZaGtrbEtxUGJadGZSTFJyS3RtYnBnSHVtR1ZlelYzelhRUC00X28zMlpFblQ2RW5xOUdhdUR4eGhrc1JhWDRwZWk0ZXFaT19rVXVtRW5GelZuSHJXeEEyUkRoS29sb096RFhjSWFMMlNIb01lVWtNcE11ejRhU2dxYlVjWTVhQ2k4eHBaSWhTYnR0V0VwbkJYdGItMXgwYWFKOE5ZUVpZXzRLT0ZVLTRmZ2QyaVMtWWNGYnRlZw?oc=5",
-      "published": "2026-12-04T16:52:00+00:00"
-    },
-    {
-      "source": "ASX",
-      "via": "Google News index",
-      "title": "What Does D3 Energy's (ASX:D3E) Nooitgedacht Drilling Mean for Its South African Helium and Gas Plans? - Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT2hCMVJIRUhabG9kYzNlVzdrRGJuUi1SYnBhSjk0LVZUbkpacF96YVk5TklUSjg4T0NxTGVWN0ZwU0ZPYU1lcU95UVE0TW9CT2haa3R6YkNsV185d2xoendmSFM4N3lUdVU1RDlBdjlwUDF2SVJ1NVR6OVFxcldlRlF5T0VIQ3k3YkhsRTNOOTRobWZZaHlEdW4wRnFDd1hpWENJeTAwdkNXYVRRZ2djU09kNXJoazUta0d4UzFQYmVCWGkxY1QtdTBSWTBGNUdGNU52aXljdFdkZw?oc=5",
-      "published": "2026-12-04T16:49:00+00:00"
-    },
-    {
-      "source": "ASX",
-      "via": "Google News index",
-      "title": "What Does Australian Oil Company's (ASX:AOK) Emu Apple Oil Lifting Mean for the Surat Basin Explorer? - Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMGdRTkFUSlBXSlZZam1RUEJ0cjZVWWMzWmNOc3FIN3QzaDZDVnRMa1ZQZEZIRXVxWjBNT1pZa2M4dUxVZk5ONDR6ODMyMFo1bWhVSVc3dGdSYWVkMmVLbUdkbDdfcGJzOExwNi1iQUE1XzRzeEw3U1lmaFV0UHF4SWhoWFgtNHNwX19ncU56UTBsZWRWdUV1THZKcXJJMnpLSy14ZkloUEpWUXRVdVpOZU4zdXEtYXpIbnpwVjZYYmt5YkZWd3I0VFVtMTg4YlVLeDhn?oc=5",
-      "published": "2026-12-04T16:45:00+00:00"
-    },
-    {
-      "source": "ASX",
-      "via": "Google News index",
-      "title": "What Does Beetaloo Energy Australia's (ASX:BTL) Carpentaria Pilot Mean for Its Northern Territory Gas Plans? - Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNDJPRFI2TE5LcFp6Tllxb3BrTWlOU0VkNzY3SHFsV010cmNvd25Za3NoYVkwNWdHVmY1MjlGUXRpUmlvbkhxR1pvWGQwY3Z5dk83RzUyWjB6ZXFpQ3RoT0hXcmpVYlF4TG9KU3RfYVdjVUs2aUFxSlkzaWlicGNXMFAyNXh4X2otTGdXZ21MN25sWmNaSngtUUNLMk91SEktZFhtNGlKX2NhaUxONDJCeW5scWh0WFlNTGpjZ0tQRUVHem16SnNKLWN0UzJoNEIxOWMyaTBQQ1hkS1pxXzRlMG5R?oc=5",
-      "published": "2026-12-04T16:45:00+00:00"
     }
   ],
   "source_errors": [
@@ -93,7 +100,7 @@
     {
       "source": "ASX",
       "via": "Google News index",
-      "count": 61
+      "count": 63
     },
     {
       "source": "News",

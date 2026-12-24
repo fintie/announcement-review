@@ -1,13 +1,55 @@
 {
-  "updated_at": "2026-12-23T20:01:18.919763+00:00",
+  "updated_at": "2026-12-24T00:10:23.334725+00:00",
   "window_hours": 24,
   "items": [
     {
       "source": "ASX",
       "via": "Google News index",
-      "title": "Press Release - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OSHFlQW16NEpjSGJZVFB5MHJHMWRILUxEb2d1bVNWY05FZXhBRUp0UnRraUxGbUlSbUZvXzUwdTRhX0tQUmNIWGxGOW9NT1R3VUJIRzFqV01LSnlhTmJnamg4RW5BVzZQQUtfX1dkZFY4Zw?oc=5",
-      "published": "2026-12-23T11:04:05+00:00"
+      "title": "Centuria (ASX:CNI): ASX 200 Fund Manager Widens Its AI Reach Through ResetData - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaGFyZDA5czJ0ZnhZWFY3dnJfcWZYNG5aUHVvMVNrWmw2WTMtSkMyU0F4TzhDZkFEbFBpcmp1Vlh1MUZneTFibFpuQ3dKdEhGelFyd19vajhTaUNfb1pkM2VxV3BKYXBoSmdLYkF0Vk5TWFVWVjVqNWlCZENxNmNJWFJyQTBwTG9iMTQ5cHdGSGVmc0llOUJubkN4UkgtV3lMVGg4TTBzY1hZemI4V0NJVGF2RHRqU3NNREt3a2oxejlEenI3ZkVsZkZwdi1rdw?oc=5",
+      "published": "2026-12-23T23:40:00+00:00"
+    },
+    {
+      "source": "ASX",
+      "via": "Google News index",
+      "title": "NEXTDC (ASX:NXT): ASX 100 Data Centre Group Funds Its Contracted Capacity - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbDh4VjMydE1QUzdUbnRGZ0RNbUwtNXNZaUFjMUVCcHkzT2lybWRaZ3M5cklFNjRwYWI4eG1wYVIxS0JHNWEzNG15VUZHV2dZS1FqeG9fRmRFTXoyNHJBYzRmTHJCVmRlU3VPWUF3dUpNdHBQX2JkWWkzNWllVDV4cnRaQklEQTU3ZU5KQ2czSXpqbmNSTGJSdFhsSmZLS2hacHNwTU5Kdm1rWDg5MlVDNktlZ0RjbGY1QTR2aUZFbmRaam9OeEJN?oc=5",
+      "published": "2026-12-23T23:39:00+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Appendix 3Y - Stuart Irving - 24 December 2026 - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRWZpWHUzVHFOOHNpdTE3RkJqTWVQTkdNeXo0UTJVM3J2cUxISmdjYy1IUFpXOVdKWDRaTGhtc1c1NWFqOWplVnZ3UGUtU21veDVkUW1XaUFpaTlubnlmSjNBVHJ1LUotbXFQZW1qTXkwN0s3V2FkLWw2SmR1a3N2UHI4MW5aUUlwOWd0ekh1Yw?oc=5",
+      "published": "2026-12-23T21:28:45+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "Australian wagering companies suffer major share price falls in 2026 - Just Horse Racing",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTy1LSUtaMzVmOTBtQWRzUWFJX0hNaHlwQWVfMTY5N1Ayb0k3QmptaENLeHdOWDJRNWhFc0VaV05RVFlIeEp2V0EzWWxHTERXUEJ6c2x3cHlGRWdaYktndGl0Nkt4ak9JbG0zbVd5UU1LaXhQZ0JIdUxvcVg1M1NtU1FTSFdEQ0l5VXUtYXB5UWdaazVLR0stUUEtN3dRM1BqbkFwQVh2RkJRVjNyWEdGZEh4dkRLbGRTLUZuc3dUVDdxRlpOVTNuM2tMUQ?oc=5",
+      "published": "2026-12-23T19:32:53+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "ASX Undervalued Stocks - Stocks Down Under",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oM0wwQXl1cDBhakxMd1g3VE1NdFJsRUNybXBGZmgtR0NzdHQ3d0cyTnBoOWFadS1LUG5EWVNWajNUSGstRTRLZ2wzMy1jVXpRa1lsQTFINGhSc2s?oc=5",
+      "published": "2026-12-23T18:01:15+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "Safe Stocks Snapshot - Stocks Down Under",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Oak15OHR4cnk5WWt4VVB5dzdfVENhNWlnal9SWVJlNWxRLWxsNnJwMU9lN0dqRENid3JtLVd3R1Z5Q2ZoNzNLQXBuX25kZkI5VFE?oc=5",
+      "published": "2026-12-23T17:58:32+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Appendix 3H - Notification of cessation of securities - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZHVmdVdOOWNEei10Q3VNZkVReFFPdXMyU00zRUFwTF9PQ29TZ2YxellOYUtDZ1BNWVhDMUJlN21wNWNwU2U0R1F0ODBvSmhqdHJQVVRpUjFGTTdXcUd3VUFtZ1JzV2RwMUJaakRoLVJGaE93bFh1WVNQSGVScjMyOUs0WHQ3WlUyUkxFY3JmWQ?oc=5",
+      "published": "2026-12-23T11:32:01+00:00"
     },
     {
       "source": "ASX",
@@ -29,13 +71,6 @@
       "title": "VanEck Australian Resources ETF (ASX:MVR), an ASX 200-Tracked ETF, Weighs Weak Iron Ore Against Firmer Energy - Kalkine Media",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ2gzaGw3NjZZMkttd3dfMW1XeHZHa1lTM1g3Wk5JWVc3R3NjeUhkUDRRRHNVbW5oLTV2TnNGRGhXUFVualRwTk56ZlVTeTVVaHc0bkx6dHd2V1lHMmlVNG1GdVBDUGs2cVotbmM3a2RQM2RsVXJBakVIUWtaajZteFo3YlJFVzlHZVpTbDVTZWkyekVfNGhvMTd4cklXQjZwRmVCTTJFbDFYeHoxeDJBTnN1cmFZb2FjM2hEWElhVUdWM1E5ZmNua1dIdVNxVU9NY3ZRblRKcm4yTkE?oc=5",
       "published": "2026-12-23T10:30:00+00:00"
-    },
-    {
-      "source": "ASX",
-      "via": "Google News index",
-      "title": "Alligator Energy (ASX:AGE), an ASX 200 Stock, Draws a Morgans Speculative Buy - Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdl81bkJsUjlPLTkwWkN1eERHZ3JmVVJvbFg3d3M4OVgzNHdqcThlejJIUWxXQ2FqV2k5U1pld1l6WHM3UnM0emhmb1ZvZjZEbTJTaDY2anFheDQ4eDNfdnFkR0FyVEVIblhOLVNfbDlteFBRVHMxRkdGR3VEWmVFbUZkLWdNRW5INTBnUzdHYm5uS0NFeDVwLVdUWG5xck9HWUVDTnppX1piNGd4MXdfbldSNlQ?oc=5",
-      "published": "2026-12-23T10:29:00+00:00"
     },
     {
       "source": "News",
@@ -61,9 +96,44 @@
     {
       "source": "News",
       "via": "Google News index",
-      "title": "OMG Group (ASX:OMG), an ASX 200 Stock, Wins Permanent Kmart Ranging for Blue Dinosaur - Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRS1HUnJXWjRaTjl6N0Nka2VDc0JCVGJVVUNzQ1o2MTdJblFDQTBiZEZtVWh0andJUElKUE5UY2FEcG45cGpmbGthUklsU3oxZEl1dWxjYW1pc1NzNmxRZ2hXSHhVMk1IczV6ZU0zWmxiODZ1amdIYVpta3VPYXVWR2x6Y0Zkd0czbFg0eVItbG5KQTQyS2xvaXVjcFZQa2c3UTJUMVVLTTJKOEhvYm1oNWZnaWxlOTh5Sm9IZWJzNA?oc=5",
-      "published": "2026-12-23T09:33:00+00:00"
+      "title": "Qualitas Real Estate Income Fund (ASX:QRI), an ASX 100 Stock, Declares Its November Distribution - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTVBanRIOF9QZ3d3MGQ0MHFkWHFFMU5xQVpDSnNNdy0tb1d3VTdENzNsUTNTY3hKY1R1RHVUSngwbURqLTFydTVDRElRQWItRS02ZHhYRHlSR1NPZS1BbXkyMmVtcXRaVm9vQjV1akw3MTRILUpwRFlvdEJCVjRCYXd3VFNxbzFpNkJLQlNIOVJzNGRud09FeDNaanNmTUM5X01sbXF6SGZGSXF1X1c0bzdjRVdNSENUck1KMVB0XzczWVFEY0c2YjNQTmQ5Qnds?oc=5",
+      "published": "2026-12-23T10:28:00+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Appendix 2A - Application for quotation of securities - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGdRQzlfUExOQnF0OHdNeXRHRHBBZ3ZwVkROaHpseWd2Z0dKamp1Q0E4aUhnRWxiQ3RxbGN1ejRvQmVIOXRSVU9IYVAyXzB1VUtQNGNDcTc0RTJ4UlJURlFkc20tMDlmQkh1ZW1vRzdoeC1XR3lTaUZqUjB3bmFvd193TDZXTmhsbnhyT1ZlYw?oc=5",
+      "published": "2026-12-23T09:45:56+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Proceedings filed against CTM - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYkJsbHByUC03YWtkV1FjQ3h4Ml84UmNiMXZ3SVIzblJJbHQ5MGxVaGlvRU5wU0dEeF9hanUzMHdKVW5KVkJBRHJPT1Foc19qaFNnUjR5V3hzZ2FXWTkzMjBJUlZIRkI0MFpoNWFwcFVMYThzZm5rWGpLTnd6X3ZmMEh1aUwxT2RNV0dmbHl5cw?oc=5",
+      "published": "2026-12-23T09:33:55+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Contract Extension with Queensland Government - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZnF4MlVPNkF5blZZT24tNXlyODRXOU9XVHdfZGtMZk5PRHFfMzROT0N5dHVkeURXS3lkbmx5U21ZNkRncXhKdkF0UldLbU01ZklYRFhpR3RCQ1c1ODRoTF9nbldoS3JvWFRMWXYtWnFKNU5IWGlQWGc1RlgwdVpsQ1o0RkNjZHBSVkNFeC1vOA?oc=5",
+      "published": "2026-12-23T09:33:55+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Results of Extraordinary General Meeting - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNHl0bHprcFZiZEZsSzJMeVcyWTYxMnE3T1gyV3RzRFVNYXdaMl9Jb0szZFVQM3hEaXc1dk9WRG1HeFdUUThia0Nfc3doWEFXSFZsSEpkZHdIV25Eb2JvamF3aV9EVlVDTmFWc01kdnR0SEtSRHpqWWVMXy1oakxEdm42SjZ2M252aVl2SDE1VQ?oc=5",
+      "published": "2026-12-23T09:27:49+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Appendix 3C Class A (2026.12.22)-2026-12-22-20-43 - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSHc3MXI1akMzaVRjVnF2TEdkRkFPT1lqU0tJWTZHMzVFWWtMYXo5cGdjOUw1aWxydFN2Y29talBnbk1aRllmOGVxX2J5RTJKWDBOS29fX3gtSDg5WFNrOF9mdndHNmgzME5lRFNtdXZENGs4ZUtsRHJTbEVod2tQdlVzbnBDLTRBRUtQd0xvTQ?oc=5",
+      "published": "2026-12-23T09:23:57+00:00"
     },
     {
       "source": "News",
@@ -82,6 +152,20 @@
     {
       "source": "ASX",
       "via": "Google News index",
+      "title": "Empire Metals Limited Announces ASX Listing Conditional Approval & Timetable Update - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLTU5NjFyWTZqMVdQcWFuNVpBMkdiS1BGZVRzU0tZMVMzZEF5RHZVdGlBYUFWNjlJR090TWlaNkpQTVhiT2hOTjVteTJpMExvcFhCZnVNVEp1cDFFeDFGZ0tyMEczRnFkZ1dXZ1R2T3c4RVpnTkJMZ2h3VElSRmVkb3ZzZjJ4dE1FNXVRUE5XaUtZN2pjanNqT3pmSVVkOVZmR1N4Vmx1RndQcmdrU1BKZzdXNUxlM1diTDJnQ0ViSUxaaDN3N2RYNVkwNEpBWm9zX1ZTM1pMR1U?oc=5",
+      "published": "2026-12-23T09:15:00+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Change of Director's Interest - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1dQdW5UZFpJZnJRRGVSQmdjLVpyeHNpNHRFQlVaS1BHVnR2MC1RVEhfV01OZ0tRZTJrVUI2eVlzNW9wcVlSeDdURmx4NjJ6cmE2N2hfVG1GbzYyc0g0cXdLNFZ0b0ZUNTBBWWlZTjNydjVmNjR6ZzFDbVlhTldJT2NqMlVuSVFmbnpJLXBPTQ?oc=5",
+      "published": "2026-12-23T09:13:45+00:00"
+    },
+    {
+      "source": "ASX",
+      "via": "Google News index",
       "title": "The Calmer Co (ASX:CCO), an ASX 300 Stock, Secures Large-Scale Kava Supply Capacity - Kalkine Media",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUnNqV0xmNVlSdkpUUDc2SjAwZTBrNlhDZVp0U1ZETGFXbzQ5Z3JLckRPM2pra3V6dThYcEVRYkJkdGlia3FYTTR6amszcV9BNEt2RDdRRVkxS2ZaVEVmcG00b2xWM0t0MFBjTXZGQjFaQU9yZzM2ZFlfYWJ1Uy11NktfLUxtYjhQaEpPak5VUTh0UGZCdWJ6TDhPX3lrS2xjdDhBZlJHMXFFZlpmUVBNcThuUFpZS1ZFTHB2UU9Dbw?oc=5",
       "published": "2026-12-23T08:34:00+00:00"
@@ -92,6 +176,27 @@
       "title": "Cobram Estate (ASX:CBO), an ASX 300 Stock, Completes a Record California Harvest - Kalkine Media",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDVKN2l0d3YzeTRGQlQxb2Q2a2RheERFN3JZOHAyTlNsYzV1cS1CMGliUGoyQ0VMQzJORElYWmZIM09BMUxTOVNtcnl2WXZKdEZGTEZmLXpKa3hTNE1ZX19KR2pfUWtVYk1hWEoyeWNwVE5sYkoyUWpyZnFvcVBwT0ZZdmc0ekk5cWU1TGE5M243LXlrMWZoTW16OUhKazBpUV9xSEtIdFRZSHRjVXI4MWRDUEtDekNXMHlz?oc=5",
       "published": "2026-12-23T08:34:00+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "CLEANSING NOTICE - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcmxIWUVfeHBpTGtkbGw3Ml9MaE1Db2FIbTgwN1BocFR2a09fY2NvTmMzTm9FRlkydmhFNk9GWFZTRDBZT09NdmhnQzBzb1VzTWRrZEQ2QVpIaHBHSWFRWVo1b2xWMEh6Y2R3R1VPTVN4X1Q4ZkM2ak9OWDN5QlJ1LXB1U0FZSDh1ejlpQjd0RQ?oc=5",
+      "published": "2026-12-23T08:33:44+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Appendix 2A - Application for quotation of securities - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRDBweFdTX0s2bURGQ1NkTGo5TGh5aXhfMnVIak9sd28teno4UHdJYlZkQ3dBTEc1aFBxSUhhSURhVXBDNzl0ODlXaU1hdVgzRWhCNVdSSkZzTHlRNnJ4ck5XVjVUeVczN0d3Y3hJaDl3NXhHYlRITF9aX3NaYkpNdUFoV3hNNy1FaDJxVUZ5cw?oc=5",
+      "published": "2026-12-23T08:33:44+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Update on Chief Financial Officer Transition - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZGZETWFrS2swRFdwOXg4VDJjMmhlMWtHdzJUdTN3SW0wWDZnVFcwdTJ4dkp0eUFLOER5dXFPSHBNU19VdXVXTzJNQjNJR3k1OHluckNScDkwN2Q0TDdZamlwbU5zOFBhaGZRVUhuMHNrZVFhZzR1N1lHNzhvVFdIaDJHVmwxdnVDNG85WWlRaw?oc=5",
+      "published": "2026-12-23T08:33:31+00:00"
     },
     {
       "source": "ASX",
@@ -122,18 +227,32 @@
       "published": "2026-12-23T08:19:00+00:00"
     },
     {
-      "source": "News",
+      "source": "AFR",
       "via": "Google News index",
-      "title": "Vanguard Australian Shares ETF (ASX:VAS): ASX Listed Broad Market Fund Keeps Benchmark Tracking in View - Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYzd5cG5kUmZST2t4Qk1ybE1BdDh1MXF0QzlEaldmX01VVnY0MG41V0g3LUU4VU1ibHBlUFF6UTRIX0FqMlVfcTY3eUhnSncxQm41NWJRdG5ZRjVkN1hSWmRfa2VTOVE1cTJtdjlzalFuRmVXTFQ0VzU2SlJZWjkwcnhzWmgwQWU2WGxIQkF4UzZjdHNPWHEtRUp6U3hoSENGbDZwWjNWY2kzVlJmeWEzV195X2Rhb2h4aXpzUUVQeGRDZHlweTB5RDZHQU8xeGNxUFFjVw?oc=5",
-      "published": "2026-12-23T08:07:00+00:00"
+      "title": "Qatar Airways wins right to double number of Virgin flights to Doha - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0dwZHF4cXRIUnZSRXNaVDNXd2hyM2JVMmdzY3lKSkwtQTU5ZVR3YW5rTUZzckJMeEltTVZwMnR3Y0JBV0xSbFAzNWttaDZ6MGhTMThQU0JqbVdQVWw2cFVYcjFYNlh1ZmRYaGIxZ19WdFlROF9URjlLY3RBVjVLWXRzVjVMVmkzUTh6ZGF5VkJ6NUh3V2Q1amlUekcwVGxOSm14OFVEM3hianVnYl9oRE0xa09DcXhOaktwQ3ljWmw?oc=5",
+      "published": "2026-12-23T08:16:00+00:00"
     },
     {
       "source": "ASX",
       "via": "Google News index",
       "title": "NEXTDC Limited: Class Action - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNai1UV2NSWG9WSTdnNzhqY0FKRDFrS2YtM2ZoZ3BkclVZaDVPS3JHNEpqNXRfY3RzNmNkZmh3UTNKc2xCVkZIR2VMOUc0SUZpYk92YWc1ZHNUN0hyb2RRNjlQa2dFNDBlejR5WXpsRFdnU1diZ2N4TmtiSWdJMkpoYlBJN0pwM3Y3?oc=5",
-      "published": "2026-12-23T07:46:00+00:00"
+      "published": "2026-12-23T07:46:15+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "NEWS RELEASE - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTTBCTnhqeVNXbUVBSHIwcEtDc2h4aWE0ekxLMFI5Tlh5OFNIU0czbFZfNGktY0trcTdlSG0wTlN6ZmJUY2RSQjJEWkdiYlRVcXN5LWFZSnZVYXNkMGExZURqV3luYU1TVjJtLWVlYzdEbGMtaW1nMGJsc1JKMWVsamVjbjlNYWRYcmlCdGpXOA?oc=5",
+      "published": "2026-12-23T07:37:47+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "Stealth Group (ASX:SGI), an ASX 200 Stock, Completes Its Pacific Optics Acquisition - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2xYanNsYTVDS1hqbFNNXzdZSTEwZWF0cG82dGRWTGd3RExpUUJld09EZ29YdVRYV0ZBVU5HZk52d2VCNjRMUGFmcDVFa01wVGtjemMzcnRTNUtzLXdad2lVM3ZPdnBnRHM5SkRrOVFTaTQwT1VISndtMlR4Q2lscHZCbVBDZ1JIaUk5MURPYmc4bVhOcmlZSHREeTVOaHFYTzZ1dUFOcUhzUm0xRi0wekFWNTNJdU9XRE9reA?oc=5",
+      "published": "2026-12-23T07:22:00+00:00"
     },
     {
       "source": "ASX",
@@ -152,9 +271,23 @@
     {
       "source": "News",
       "via": "Google News index",
+      "title": "Epsilon Healthcare (ASX:EPN), an All Ordinaries Stock, Gains TGA Approval for Cannabis Soft Gels - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnRRdmp5STZCWnBMTEctb19DaGlCYURZZ2l5b0JsNWxramcxWTFBZmdnYmhkZFFaYmZzNmdoVTFBWUV1UEZTaHVlRmdiWUxOSzVnN3Ntc0pkYTc4anAycEtDTTlnbEI3bFlIOGdQazdhOUlEaE00X19mYXJHZE5nR29KbmdSQ0pHeTY5RGgwM19fVkFyYWx1a0k3d0pFZXpqTHkxUjczVnFhVTZ0Zk9qX09OcnI1anc2QkplNndfMnlGQW1IMDY4TEQtWVFnby10?oc=5",
+      "published": "2026-12-23T07:18:00+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
       "title": "Where Does Betashares S&P Australian Shares High Yield ETF (ASX:HYLD) Look for Dividend Income? - Kalkine",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSVZORWFfZVdIV2VZTlRJZURnMXNGckhnV1FZNW0xZ1RRaF9TeTlvckJzVkxmQ3ZPYWFTVFBTeUthUkIxeWZVYVRpc0xlaTlpZ1NQZ21IdUxuYWxmZWtRbks2OU00TnVyTzhIS2lHTkJTTlI5bW41WWhuVXpiMF9MOTEwdnluckE5SmROY2ptVXlwc3diYmRHd0FESHl5UXV5cHNHa2FVb2NXRnFTdW5NRGIwb2s4MldVaW4yVjRZcFBJTVN1WjdRTFlMVzlueDlicmc?oc=5",
       "published": "2026-12-23T06:58:00+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Market Announcement - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDBCWVNDUjhITzJadEtWc01CNFNlY1NFcy0teEZyZFBFNUtaY1Y4ZExtYjdtcEhvV3VWYk5WYTVwSDVPQmdqVVg3NENzM2pFVkdBazhvOHg2QldkRzYwZUtQLVk0WXRxV0hYcWtqdGdMR2NwbWprZWQwNkhpSWRpV2pmenJjVmJyYmhGT1ZFMA?oc=5",
+      "published": "2026-12-23T06:41:16+00:00"
     },
     {
       "source": "ASX",
@@ -162,13 +295,6 @@
       "title": "The Lottery Corporation (ASX:TLC): How Is the Finance Leadership Transition Taking Shape? - Kalkine",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWEMzaGQ2RFhzNVdxRUlrNGNKUFktZzFURURQbEZSX0V3M0c0NzRKRkpNR2dXODZmN2drYlNwbnZZcnRhTjhTdUtMTFNwUXVZZ0E4ZDFKUm1pRUk4UHA5bWRzSkhGcG9Hd2stLTVLRnN4NDF1MnNrV1hlOUhzbERNMkN3elY1UXhpYUp3eWwtR3dBOFdxQWpzbTV0cFVYS19PN2JDOW9OTEtjX1FpcXh3bDl1dUIzQTJNeVQ4RV9n?oc=5",
       "published": "2026-12-23T06:00:00+00:00"
-    },
-    {
-      "source": "News",
-      "via": "Google News index",
-      "title": "S&P/ASX 200 Gains 2.07% Before US Inflation Sets the Next Rates Hurdle - JournalArta",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkE2RzRpZE0xbmJtbVlvV3pYWDU0dHRKS05kd0t5N3lEdjV5dDVhbXJuX2c4d3RFQUQ3WmtaQnB4YVh0bjNsVmRqcEFTaHlfbUotN3BtYmlId19fUm95d0lIRWFURGFQSE1VVGdMVFpVdFd6Qm0wRTJSZ3U4Y2k0bndfdW5tbmkyc2dzVEdnUEtxdV9tbTVaRnc3OF9VbDZSY1VmVldyQlZsaUU?oc=5",
-      "published": "2026-12-23T05:29:19+00:00"
     },
     {
       "source": "News",
@@ -227,6 +353,27 @@
       "published": "2026-12-23T05:01:17+00:00"
     },
     {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "HAZER ACHIEVES ARENA FUNDING MILESTONE - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnRiR0dpX2l0OWJNRFpMMERkWnpNLWFWSHdsX3BaX29xNHJpdkdWbU4teGpuOUFIM3NMXzFRdVV3d3ZfZlE4dVJtaHg4Yl83ejU0S3FyN1ViLTFWcVBqNDY4MU8waUJiRC1odnFHMlI1ckFpMExRbndkMGplcUUxemI3S2xzV2MxOWlpenNhTQ?oc=5",
+      "published": "2026-12-23T04:55:11+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Entitlement Offer update - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdzd2T1FXUVdWamJIdWlHMWVqci1zX3hXYmctZXdMeTM1a2k4ZWFuX1VrbjM5REJ1eXJ4VHpNbmNYU1Z2d3ZaQVVvRDQ0eDZjUWhnNkNHbnBFelRiUnBBaDI1cE9sMDJqelFDZTR3VzFTQm83OElDOEFEdktuN0kxcTZPbXloVHNydUc4elloUQ?oc=5",
+      "published": "2026-12-23T04:55:04+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "23 December 2026 Market Announcements Office ASX Limited Level 4, North Tower, Rialto 525 Collins Street Melbourne VIC 3000 El - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFdpUXdGQThQcmY4M2tHZ1RDVEtNZ3VjVUVIb0IzYmFiWGQ0Z2ZMUm82ekdtY3oxTmdVNGxVSkFsdFlGVUdCMWhXYWw1WFlUYklhVk5qUjc5T1JZT3cteFZfaXJpcmVkaDZHU2JEVnlwclRnQy1fY2c4ZjA0OGxOMEhPUlNSeEFZendoTG9BSQ?oc=5",
+      "published": "2026-12-23T04:39:39+00:00"
+    },
+    {
       "source": "ASX",
       "via": "Google News index",
       "title": "Electro Optic Systems (ASX:EOS): ASX 200 Defence Technology Group Builds a Chart Base - Kalkine Media",
@@ -234,18 +381,18 @@
       "published": "2026-12-23T03:44:00+00:00"
     },
     {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Rare earths stocks rip as US chip curbs revive trade war fears - AFR",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXhDcHBWRGo5MHJjVHE5WDl6ZkJhc2FyanRqYUhvTm0ycHVfQ3lnWWFaMEUxM1phOTFyazZDVlhXSGIzaVotTVFGejhnN3R5N0E5UG5vOE1Fak1JcHd4S19PRTNVTXhuclhSUGFxLUFEMXZXclFpdWJtX2ZrbFliUU5ULWVFWTI1ZTIwVWxaZldhNVdhY2gtcFJQdklBZzlnMWpoLU1wU3JQSFhWUk94U2g3TDRqU1RFeGFab1ln?oc=5",
+      "published": "2026-12-23T03:13:00+00:00"
+    },
+    {
       "source": "ASX",
       "via": "Google News index",
       "title": "Dateline Resources secures US$250M Trafigura financing letter - grafa.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnNUUzljZnpnbVB4bnpNQ1V2emFmUDdrZDdscVRPdVU1UXh1bEpDQ0Z2ZUFBNDJIa1JTUXFPUWd0clE2Mlc4QkRwQ0dCc1M1SEtVV3cyS0x2aXBhdkg4eXpYcml1RTJtWnBWU0dQOU1PNkJWSzRPT1hObVdmaXZYRGptQ3FoczJuN09oYTZRRGxneWQ2QUs1X21rRW8wUQ?oc=5",
       "published": "2026-12-23T03:07:32+00:00"
-    },
-    {
-      "source": "ASX",
-      "via": "Google News index",
-      "title": "Riversgold completes 12km2 Black Panther gold acquisition - grafa.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVDdpam1PV2VGTjhVYnprQUlGT3c4QkJHLTFYbXNINmtMS1hISHQ2MXdVNVFvM1E3dmxoSkVpdWJ6Q1NqamtQeVFiSzdJam9OVmFaLUg0dFpKT0VtZ3NSS3NoWGRteVN4NHZZdmt3Wnh2OVZ5dmtRRV9HcUpXZ0xPVWhCN1pLT1JYSGN0Rk01LVB6VzE1QXRsRQ?oc=5",
-      "published": "2026-12-23T02:52:28+00:00"
     },
     {
       "source": "ASX",
@@ -360,11 +507,74 @@
       "published": "2026-12-23T02:34:47+00:00"
     },
     {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Appendix 2A - Application for quotation of securities - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcm1IMnJDY2hPaVlsMnN6V2R4bm1rSzdEeml5UHhYdHZCT3c3WV9sbm5ZSEdaZGxZRVZrVXhJemlZUWxQTmNZcDNNX0hnRFpsTEpua1ZKTzZBS1cyOVFjdDY4dVhLQU5jZExBdUk1Q2tzYTVHQzZlc2M0S2owQXUteGdGUVY4OWtqZUZSMEF4QQ?oc=5",
+      "published": "2026-12-23T01:50:39+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "MESOBLAST TO INTEGRATE NEW MANUFACTURING PROCESSES TO ENHANCE REXLEMESTROCEL-L PRODUCTION - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdDBncDV3QWdpaktGQzFRQ3VGN1lVdGFyUXoteEJvOFRBcTJCbVljUDNpaUtuQ2Q3RUZhYnBYdElqQXBTUzQwSmJ3dEVwaGN6dlJMRGpiZWltenNsaTZCSnBwUmdaUmhQaDBNQ3ZDSHpmOUVsem8xVklvX1dnWFRxNi1GQ0xid1pkRjQxS21JQQ?oc=5",
+      "published": "2026-12-23T01:44:42+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "State Gas investor presentation – SPP draft - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVDhMRzJ1ZTdyRmctNkpCRlROaHBvV0RFM2wzQzJhTHUtQ05jVGpNOXEzMWxwaTVWeE1OU2NWTFJwNXhsSWNBZEdSZTZjN2ZlVDFKRlRVTmRPUUNVVVBONGxlZ0h3U0N3SUFOUFdSVl9yLUFESHhwektWMDdETmFab0lISm92dmpGMnhVeFR0dw?oc=5",
+      "published": "2026-12-23T01:42:52+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Yours faithfully, Daniella Pereira Group Company Secretary For more information: - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMnBrVzQ1OS1la3RmY1lzbDRzQXNjZ01URzYzeklkaHpSQ3hLUm5NYUh2UzhhZXFZQzVua0lTNDAySXJMN2wzM3FtbUtTYTE1b1c1Y1VweWtFLVhPU0dFTjhyZkZnYVNPU1paQ3FONkpsbGhIWGlNZmFqTUxlS3pHOGI3dDFHMF9lRFFBUlRmRQ?oc=5",
+      "published": "2026-12-23T01:41:07+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "This is the Report title - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQXRkMFpBeTVUb0dpdmI2eTgxNW15UmpIVkFlaUFadUVkbHdkcVpDVElzUWQ0eGxmNnR3UkVJWmkzNzVjRTlkWkZNb1Nib2pMV2xXOU9Tc2cwQzc0QlFBT1VPRzVVNnMwX3hVQ0p3azZvRm44TF82RWdNTnU4ckFiVVZlRTBqMUFaTHVFNjctZw?oc=5",
+      "published": "2026-12-23T01:32:42+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "23 December 2026 ASX Market Announcement Office Via: Online lodgement ASIC Form 484 - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXBjOWstZU1fYy1xNElMNnFGcktXa0UzcFRZbW82MUtUSXBzMFJOWldJMDlwaUtlaU1NVTAzcEl0T1hsVEcxTVRBRkFZQ2FuZ2NXZGxvRnhvMDlrS2wzTGVHeWNrZFlZUUQzYlJ3RFFVeGozSjVmc0pUVmNRaENCUk1pZ25obnJHWEJMcmxLdw?oc=5",
+      "published": "2026-12-23T01:26:11+00:00"
+    },
+    {
       "source": "ASX",
       "via": "Google News index",
       "title": "Monadelphous (ASX:MND): ASX 200 Engineering Group Extends Its Ichthys Work - Kalkine Media",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaW9tZjA1UDhqdWRQMmJ1VE96YWFFRnM1WWRzSVZ1bGM3dkpiN0wta29Lb0oxZHBvVGZ6VC01clpVaU9kbWhnRDVMckdrRkUwT3lkWUtsOTBYbGp0WDk4RDA1UlQwRDBNVmd5c3hWMTFsZlI5MnNOSms0SGFVZUJiUGJfdTZOUUJNd2lGeFE1S2ZFQVkxeVNGeXVyN1ZZZVhtbGQxNkxtLTBnVUpoM1NTOU1zbzlvVkE?oc=5",
       "published": "2026-12-23T01:26:00+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Appendix 2A - Application for quotation of securities - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMkZHaEpGQ214VkdyNDhXNmFlemFBX21ueW1Rd293NHNxeURjUC02Q2pfU0g3aDgzakNXam9rU1hfTnB1bldjcEtTdWpNN0IwdDBkNEZObEExQzBVdGpZUl9pN1k1THduUWRQZDlWZ3IzX1N4OUUyQTJMNWJoOW52QndXakRQR0V6QTZ1YWVZUQ?oc=5",
+      "published": "2026-12-23T01:25:08+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Appendix 3G - Notification of issue, conversion or payment up of unquoted equity securities - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZXFOeEpJcWpXTFJNRktkUUdJcFBUdEpTMlhIdDlkWUI5eDg1dDlsRnZJLURVRWU2TllCYjBKRk5XU3puLXpmcDZuTXluSDdxRV9XbmNZTklKaVZYNFVkTTFxN0FOTURpVV9uYkZWbHRzeWhJdFY4SHlKQTZ6aENpWWtoVnFvaXZpcUFPMlJiTQ?oc=5",
+      "published": "2026-12-23T01:10:38+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Establishment of Audit & Risk and Remuneration Committees - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcFkzdXZVNUY1QW9odm1JaG13aDNCNjFvaVVoZU1tN2ZDeW8zYWZoOFlHU2xCakxRZDkySGJubWdnSFVTMmxMU0hHcERBSHJyb05zTE9rMHVHbGhxYzBOY1Z0MnZkSWhTajRkYWtJbHlFM3VKbHhrdmsxemVuTkZWMnhNeUVYRXpvRGI1bWNfVQ?oc=5",
+      "published": "2026-12-23T01:09:02+00:00"
     },
     {
       "source": "ASX",
@@ -381,6 +591,27 @@
       "published": "2026-12-23T01:03:00+00:00"
     },
     {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Market Announcement - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWnFIR1VGbUJUUWNpd3huTDBPenBid194cFVZZmdKbUZ2VlIwNk93LVBjSUdGbVFrM2tneDBvYUhfWXpQSTAwbXZDNXNQenM3cmNEZlp1NE9mLUhOQmF0RVpDbTNHaENHbmhFNHFKUnJFdFJOdEtZaHpDQ2l2SHk3a2pHaU5UZmpRLXNVS05abw?oc=5",
+      "published": "2026-12-23T01:02:56+00:00"
+    },
+    {
+      "source": "ASX",
+      "via": "Google News index",
+      "title": "Australian Rare Earths secures EL7181 for $350,000 - grafa.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVWo5bHVUSE1zUjFpOG1hdV9MM2ZqVS0zMTBXbE1qa0dJaXZkd3pKR1BUV3FoVmtwZVRDMWFxUVBQVlBGMDdOa0owelUySWpGakM5czJfLWxPN0poWGxtbnNvaVBETk41WWR5TlNEOTRRQ0x5d1NKMmt4UVQyWVpRRmw4VHVORmNwZXJUSWNB?oc=5",
+      "published": "2026-12-23T00:52:17+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "ULTRANODE™ 95 PILOTING AND PROTOTYPING SUPPLY AGREEMENT SIGNED WITH XBM - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUTgyMktBbXRoeDIyN19sOW1YX2lKSUUxeHVLZWFGUG5ZaDZXWHRiTms4S25VRjFhNzFZTllPN04wNkpyMXBTWkFOdWh3NmVsXzl2bXdVMlRTdjI0MnA4Zy1yc3VHTlIxVFVaOFRMdnRDblZfd1M5M3RTWU5mRlhCS1VwMFZ6aXdOOUZoZG5Caw?oc=5",
+      "published": "2026-12-23T00:50:31+00:00"
+    },
+    {
       "source": "News",
       "via": "Google News index",
       "title": "Vanguard High Yield ETF (ASX:VHY): ASX Listed Income Fund Shows Which Stocks Drive It - Kalkine Media",
@@ -393,6 +624,20 @@
       "title": "iShares S&P/ASX 20 ETF (ASX:ILC): ASX Listed Large-Company Fund Leans on the Biggest Names - Kalkine Media",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeFFpOFptYlRkOHVuTU9scGVkdzFSU1hXV3Q5U3lYdFF6cXFpX21sQ0dPSHpCeTYwXzBySFZRZlJZMjM1N25CUEhhV004WE1aUWcwRG5waUg1UWk4YU5YR0V3Rk1xbGJidEQ4QWVwSkUzRk1KZkVZNk5QLW9YajM3M1VQM1lpTm12Q3psTTEtNXFXZkxSNXRIcHNBS3lwaG5jVk1UUXlRbTR1NWJzWVpMeUVXYVJOZDdub1dFUG1MaVM?oc=5",
       "published": "2026-12-23T00:47:00+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Withdrawal of quotation of Ordinary Shares from OTCQX - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa2FtSlc3WFdGZDl3QW1LTUpzN0RZSDJCT016SF9aVXRaX2VxOHcyQlR3cF91ZTZFckN1VEhFamtKVTNPRDZUMHZVSTFRQkhoSURjM25BTGc0V1JlWTF6aVRHWEdUSmZzUXo2Y1FxcjQwM2pKTW1iUVZJSFNoNFNzd01sekFhcWNUR2V6YlQ5OA?oc=5",
+      "published": "2026-12-23T00:44:31+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "KPG Announces Base Level Dividend 1.2423 Cents per Share for the December 2026 Quarter (Post-Consolidation - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeWNJQ1JNRm4tSnVpaU1iaXBQeEpGX0RUTk1OT3l4czBnSjlaci1KekxnX0ZBdlF4RkVxX2pqOWdZanNCdGo5WHNUQUdVQVFJMjRhWTJIQW13ZXNnNGZ5ai1DbHZPS3VSWjMxdG82YTNlRThGNW1tV2dseGNKQjI0WnNxYnFCSkIxWElKWVc0bw?oc=5",
+      "published": "2026-12-23T00:44:31+00:00"
     },
     {
       "source": "News",
@@ -409,43 +654,42 @@
       "published": "2026-12-23T00:43:00+00:00"
     },
     {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Appendix 3G - Notification of issue, conversion or payment up of unquoted equity securities - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdFhfbHVDWkhNWGw3OTdWWXU1V1I1d192dlhlajNnWThaXzZPTUdBdDdFemZ5cmw0MTBrdTZqdEpKdU5kanBsQlRDOFJXcmhFbzdpWmQxLUtKeHBIRFJwNFBEVzRfemVqWTNLSUN0VU56Q2ExZU44TG9YbExhWE1oSjNqSFJQbVdkQ3l0TkQ3TQ?oc=5",
+      "published": "2026-12-23T00:36:42+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "AUSTRIAN GAS AND OIL OPERATIONS UPDATE - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS2EyOHBfWDVvWEJ6d0N3amJCRFdvc2lwaUJ0QzlaUkJhd0lCVVNad1pIenJyRUczaWVrVzBRWjYzTnItemdvLU80NmUtQnZBR1RBM2NqUFVLUmNHZVdsX1ZvdlBteS1NNFpkV0syZzFkU2ZBdjRrSnRHZVluNlNaVXVQclVaa0RFQXlyX0p0dw?oc=5",
+      "published": "2026-12-23T00:36:39+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Andean strengthens Board and leadership team for next phase of value creation at Cerro Bayo silver-gold project - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeWJVSHVKSWk5a0piazY2UDhyczR6eU54TFNoald0TVktV2VtNmlJa1dhdGtPNEN0c0FBblA0ZloxRlBXQ1BpTFdMcE9PaUdvYjlBN0ROdjB2c3k5MmFTVVJqYkR2NzBzclFxNDFYVkFDRk0xczBfNURNRGNhZHdLUFZ5WGJfYlE1Y0dWcmx6dw?oc=5",
+      "published": "2026-12-23T00:34:40+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "1 ASX Announcement Court proceedings in relation to Scheme Implementation Deed with KKR - AFR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRHZWcU1KcmxHUDhxWWMyM1lwcEpBU3hnNkRrWER4UXdiRHdpSWNrYmkxZ3M1Z0NIcGNERnI2QV9uLUlOam1DWFVYcDVRc1I5N2JZV3ZfelN4aXRaeUVVQUpqbk95Y1NTTjBLV2lRZnh5T1FOYW9rbUZTMFl6VlgzaVFYQVYwOG9hdk5aX2pTcw?oc=5",
+      "published": "2026-12-23T00:34:36+00:00"
+    },
+    {
       "source": "News",
       "via": "Google News index",
       "title": "Argo (ASX:ARG): ASX Listed Listed Company Sets Its Next Dividend - Kalkine Media",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYWZTYmxhTEx6Q2M1bTZOYWxUYTl3THZVemowX1M0VEhaeHFHMFNJcTJnb0lodGREN29pMFN4NlJFbFRGTDk5aHFBc2padDM2Z3ZfUjBxRFZHd0xILVptSXRRTS1EMTFfMWl5MWhEU0xYcVZ6ZW4tSUgzOWVONzJ4ZEVtc05ZSEJJbkREQ1FLeUhLVHVUVEFMVm1OTTRMNzV5RkhLSVJxWQ?oc=5",
       "published": "2026-12-23T00:32:00+00:00"
-    },
-    {
-      "source": "News",
-      "via": "Google News index",
-      "title": "4 ASX shares that could be takeover targets in 2027 (including NextDC) - The Motley Fool Australia",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUdnWXBIUW05LWFhSlpBaXoyWDhYZmxXQVJfLVVxcHdXRWxwZ01TdUwwVlVIdndianl5V3FVYmwyTmpBbXFsekY1QWpFcUtaZXlaN3BlUFNFLWZ1TnpMdHVIZUV3bWZHUUljbHl0OGhQRG5zV0FOVFBBcUVVd1JSa2JkelBTUmJIQ1liTmFiQW1VejRIdFI0eGVtNHJQYWpqQ1dLcmRyQQ?oc=5",
-      "published": "2026-12-22T23:29:24+00:00"
-    },
-    {
-      "source": "News",
-      "via": "Google News index",
-      "title": "Australian Stock Market Today: ASX Futures Edge Higher On Oil Spike And Inflation Watch - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOX2xjWHRsNDFZbUNTdGVYWWI4TTM5MjNOeF9IZG5wNjgtS3p5OVpybzRiMGh3cXdHb3VuN1BLdHU2clNpMjl2R0Eyd09yNm02RUJVZXFoUV9McE9Fc1E2NldYZkxDam03cW85Z3A4YTVLbW9mRWY5YzdEdUtyV09rVlVNb0p6S2ZudmxGTmxFdE0tTHNKUUx5MTZvRVhIejQ1YVd2NlVaMVB2eGRxOURKZUVwLWpoR2tWMlZVeWJWTUE4VTNQZUt5aDk2SlowYm9NSEtxWnUyTnZxcFgwTWhBNFFfblVEVHFm0gHuAUFVX3lxTE1oT1FCMExkWGpqQ1Vqb3FmNXk3c2dFUVNGMW53WThHRzU3Y2RuamxPcVczUDFjVzFiMDdEU2RRRE1jMFhudWdZUkYxNTdVaEhOTi14Uk1jVzVvX3RHZjRFRDVhSGlIQW8xZ2g1S05xVUlFdEVJSjhIRnJxcEYxam9kSXk2Wnd0ZE92YktNaF9GMnVJeVV6S2k2ZnBJZ1pmc0NxQ2x0OWlkblRfaWhjZ1BXN0pORUdtVHR6OVdCUXN2STNwTnpsUDJfTmhVdjFzZjRRaE4xNndCQVFGWVh2Mk5ITE54dnFsYTZha1RTLWc?oc=5",
-      "published": "2026-12-22T21:11:43+00:00"
-    },
-    {
-      "source": "News",
-      "via": "Google News index",
-      "title": "Insiders At Ariadne Australia Sold AU$2.7m Of Stock Potentially Indicating Weakness - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQXpZSDRWNVJ2Y3M3MXJCUnZMZXdLWGdSYklHdEl6MTk1UUNaZVBVcW85d21OOFc0S2lOdjJ5a1Q0Qmc0T3U3cUN0WnVFSE5KNHZFX1BnWFJoX1MwZkkxWkV3ZU5nQnhJSW03Vl9yVmdwLTczcVNBd3UyZ3V6MWRUX1N4aW43emg2Mzg1WUJrcU15cjBPbGVKZ2VkUGd6R1kxdUVKZW8tU3FmczN4d2Uzc3lJaVJsTTZ3d0hfUUxzdzlqM3lfdFZmMUVuR0NPTUNmMHlfUTRHUFFrbGNncC1iUGJhbkVzU2dk0gHuAUFVX3lxTFBSZ3FfQ3lRMWd2QWNtbm9Jb0pjdUlrWWh2QmxEc0Ytd2Q3ZDRkZ3NXMXcxdVh6ZV9vWlBzYk9FbE85MEgzZ2JPeHkwZUk5NFlyaHJuOUgtUS10V2wzRkRKYjJEYjc1cExiSVdBSTNzVHJYX2laQk1qbmVQSGdxa3d2Z1RSUWxNYk5kTV95d3B0WVItazhRWEtBTVQ5clhMOUJxN0x4Q1dYR1paV1h1QUNxbGZYZmE0aW9McThGNzhEcmpjeWd4MTVwbzBYQVZybWwzTzJmenZiVUNuYUVxeTBqTlZhYmZoOFB2OUx0QlE?oc=5",
-      "published": "2026-12-22T20:35:33+00:00"
-    },
-    {
-      "source": "News",
-      "via": "Google News index",
-      "title": "ASX gold stocks: Australian producers, developers, and explorers - Mining.com.au",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85V0t4QUlRUTZsTWhBUkk2SkRzb3EyUFdyZnZRQTl4MDJUVE83VVZXREtiVlZIVjlQQWRQMFpiQmZqMmVlQkQwY0FRZU1Kb28?oc=5",
-      "published": "2026-12-22T20:30:39+00:00"
     }
   ],
   "source_errors": [
-    "AFR: HTTPError: HTTP Error 429: Too Many Requests",
     "Reddit: HTTPError: HTTP Error 404: Not Found",
     "Reddit: HTTPError: HTTP Error 429: Too Many Requests",
     "Reddit: HTTPError: HTTP Error 429: Too Many Requests",
@@ -455,17 +699,22 @@
     "Reddit: HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "sources_attempted": 10,
-  "sources_failed": 8,
+  "sources_failed": 7,
   "source_counts": [
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "count": 100
+    },
     {
       "source": "ASX",
       "via": "Google News index",
-      "count": 63
+      "count": 66
     },
     {
       "source": "News",
       "via": "Google News index",
-      "count": 63
+      "count": 64
     }
   ],
   "note": "Public RSS/index links only; not an official licensed ASX/AFR feed. Titles are not verified facts."

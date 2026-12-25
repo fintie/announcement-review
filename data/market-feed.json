@@ -1,13 +1,55 @@
 {
-  "updated_at": "2026-12-25T17:25:10.510378+00:00",
+  "updated_at": "2026-12-25T22:00:01.344444+00:00",
   "window_hours": 24,
   "items": [
     {
       "source": "AFR",
       "via": "Google News index",
+      "title": "Private Markets | Private Equity, Venture Capital and Private Credit News | Australian Financial Review - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hdFdXSzZoZTVwU09XNnBIU3MwTDl5dmIwZlZPNDRHODFnMzRxR1JyUEVCQnI5TGQ4bEN5Mlo0UFdGdXBmaDYyeExjWlFnbk04clJtNGNn?oc=5",
+      "published": "2026-12-25T20:28:23+00:00"
+    },
+    {
+      "source": "ASX",
+      "via": "Google News index",
+      "title": "Beetaloo Energy Australia Limited's (ASX:BTL) Path To Profitability - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWk9tZTdZRDYtdkg1eS1iSmZxSmZFWG9wNVBBN2hGOWcwWW5aSnM4enBFeHZnNnlvNmlLUjNOZVFGd0p0M1p6WFJ2NWlGYTlnY1pDQXdPZ3NRZWp2dDRob3NxX0x0WWdVbHNLd0M0eWYxbjRnZms4b2gxNmpJQ29FSFpqUmRONlQyMnlvZzhvb3BLZlVTb19xTjh1a2dLUW96ZE1JRGVSUXYtM2pNLVY0OXVabWRpU1JvdUZsc0d4eXRSLURUaHkwYnlnbC1lYnNPZmQ3djRuTnFvT0ZHX3fSAeMBQVVfeXFMTU5wYkVKNi1neEh5VVVCR0UzR1FMcENGSjlYc0FMS1B1U3l2N1lOYkx3bGh2dzZMcWs1Z0p6N1BlM1U3ZDgwMnljcElvN2FkUzQ3cTdtMmxsLWp6QTZrdEVGZmFMZnVyb2p5YVdyTlpHaUdKWVhjRlRNWTJfejA1aG0zbWxvQldaT2VFcFpsYkpvMVByNHVzMnhSOUswVE5qUzFFTG91dkZDT2dfbU9TRkloU1JIRDNmMnZhM05hbHFTeHR3ZUxhMmJNR0lFVlNudVBTdXJ0enU2SFhHRFRQWTdMRE0?oc=5",
+      "published": "2026-12-25T20:10:54+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Topic | Home battery | Australian Financial Review - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FTV9sSVdjbUpzRmpaX1pkMFBZMkF5NXIyVXNLcGxRU2dfeUlfckl1SmN5UV9HOHJEVUFDaU90bkdJRWM0WUdzS1ViZXhNM2FJUkd6czN3?oc=5",
+      "published": "2026-12-25T19:28:45+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "Madeleine Bower - AFR",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wN0JuNExJUTBNZEx1cnRfc19JNDYzTjJKY3ZDZ2ZBSU9WVEtLWmZzYkhsSENtVEZMRnlUY1N6cV8ybF9wclhvblJfR1hkS2ZyeVJqWkRiZmM?oc=5",
+      "published": "2026-12-25T18:58:56+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
       "title": "Topic | Firmus | Australian Financial Review - AFR",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpOUJsN3RXenpxUEZLeG9HdlNUemFKa1NuZUVVMEJGbGx0Ynh6TzQ5eEVVWW4xWUN6Zm4yLUNmendKNHdJRVM5aWRmOWRPQQ?oc=5",
-      "published": "2026-12-25T15:56:10+00:00"
+      "published": "2026-12-25T18:50:41+00:00"
+    },
+    {
+      "source": "AFR",
+      "via": "Google News index",
+      "title": "The comeback kids: Investors’ hottest trades for 2027 - AFR",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON2o1RVQtdHdZVWIwWkdrUWMwZ3FJS3U4NFQyc1IzaXZhaGE4S19OZkJjd2VKd29iaUlMWDNBLXA4OEprV25OeFNyQS0tRFBQM1R5SXFFN0tkZFprRTc2N1ZJZ3ZZbWJlekZwajlBZmc5ZGhEa2V2VzdBWTBWSXhjYTdIdTJCWkVOQUd5b00wb2tBMzBxZkJlb3NaZzdXUG1yVXpVSThia1NNdl80d0ZB?oc=5",
+      "published": "2026-12-25T18:00:00+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "I’m skipping the Boxing Day sales. Here are the ASX shares I’d buy instead - The Motley Fool Australia",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM0JPSGNzbGYxLUI5azRfOHpFeElCVGxGRmRSblRiOUdoMU9GOXNGT3J1am84UjNKWlZBcm05RmNWX18yZXNiYW1rRjVTY085T0R0T0Q3NUdrRjlzLV9HRkM5eE9KUERVZHp5Nk42eU1VVWVUSkJVMkFkR2gyeU1fMTVVdVZjZUFXZFYzaW9RWGpiQmx1MWdpLVdwQ3RyOENwcWM0ckJXWFFadDg?oc=5",
+      "published": "2026-12-25T17:30:00+00:00"
     },
     {
       "source": "AFR",
@@ -26,23 +68,9 @@
     {
       "source": "AFR",
       "via": "Google News index",
-      "title": "Private Markets | Private Equity, Venture Capital and Private Credit News | Australian Financial Review - AFR",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hdFdXSzZoZTVwU09XNnBIU3MwTDl5dmIwZlZPNDRHODFnMzRxR1JyUEVCQnI5TGQ4bEN5Mlo0UFdGdXBmaDYyeExjWlFnbk04clJtNGNn?oc=5",
-      "published": "2026-12-25T14:39:55+00:00"
-    },
-    {
-      "source": "AFR",
-      "via": "Google News index",
       "title": "Alexandra Cain - AFR",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhZWluNUpSZU9kVXdvNTBIdG85bWFNcFUxQmtsdldLb3BBVGY1dEJ3eWNJMnNQLUlkQ0huZFdzazNNc0ZWVXZtRW1ReTk1dVZPaWN1SGhuNA?oc=5",
       "published": "2026-12-25T14:37:52+00:00"
-    },
-    {
-      "source": "AFR",
-      "via": "Google News index",
-      "title": "Topic | Home battery | Australian Financial Review - AFR",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FTV9sSVdjbUpzRmpaX1pkMFBZMkF5NXIyVXNLcGxRU2dfeUlfckl1SmN5UV9HOHJEVUFDaU90bkdJRWM0WUdzS1ViZXhNM2FJUkd6czN3?oc=5",
-      "published": "2026-12-25T14:35:54+00:00"
     },
     {
       "source": "AFR",
@@ -75,16 +103,16 @@
     {
       "source": "AFR",
       "via": "Google News index",
-      "title": "Card details stolen in major hack on popular label - AFR",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTmFzUVJRRzk0LVR6b0RVdW1hb3p4LURPTklzOFRuTTJodGVmUGRJNC1JRlVXMWlBOWdGZWJoYTN1a3FFcm1HN1VFdUw1d1RYNzlhMlFtZmQwODVLUThXQ0Y2VVJvazRFQ0VKSlVfa3M4cGI0LWxrdVFnWDZaNGkxeEdhN09TTmxyZHlhTHF3SDRaaml3X0NYeWlJdnhjQQ?oc=5",
-      "published": "2026-12-25T05:19:00+00:00"
-    },
-    {
-      "source": "AFR",
-      "via": "Google News index",
       "title": "Rebecca Pike - AFR",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmUXk5ZEozZmxDNTVaTlFhTnlHeEY0YXFVaVVtY0dNb2ktM0Z0cDlqTzdubTRpUEEtLVFSVWdJX0lsOWQ5dF8wbmFCbXloV2tQb2xlZw?oc=5",
       "published": "2026-12-25T04:31:25+00:00"
+    },
+    {
+      "source": "News",
+      "via": "Google News index",
+      "title": "BPH Energy Ltd (ASX:BPH) Share Price, Forecast & Analysis - Stocks Down Under",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5USFA2cDgybklXX1ViU2V1OWhLNTdwSW9GQUdBSkotNFYzRnoySFBGRDMzeWlKVnlvUVEtVzdDUDRuUGluSTFIRHlaWkcwa1Fac1B5WUJkZ3BTVTEyM0tsVA?oc=5",
+      "published": "2026-12-25T03:12:33+00:00"
     },
     {
       "source": "AFR",
@@ -99,13 +127,6 @@
       "title": "Topic | David Jones collapse | Australian Financial Review - AFR",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hZHQtcGRLYmRMWVFJYjAwUEV3WGs3WFRSR0puZXZ6NUdPYXRJaU1sdzd0RHlxRzdzOElhelBPRHZwOEp3UnJKWVhMRnNhQXhZbmhUenktMkszV09rRFRORA?oc=5",
       "published": "2026-12-25T02:03:05+00:00"
-    },
-    {
-      "source": "AFR",
-      "via": "Google News index",
-      "title": "Madeleine Bower - AFR",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wN0JuNExJUTBNZEx1cnRfc19JNDYzTjJKY3ZDZ2ZBSU9WVEtLWmZzYkhsSENtVEZMRnlUY1N6cV8ybF9wclhvblJfR1hkS2ZyeVJqWkRiZmM?oc=5",
-      "published": "2026-12-25T01:51:50+00:00"
     },
     {
       "source": "AFR",
@@ -127,27 +148,6 @@
       "title": "Emerald Resources stock: Manda closes A$26.5 million IPO - AD HOC NEWS",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEZNbVB2RnhtQnNCR3hrX0pRLTlSMnFXUmJtY1p3MVJaOXUtRTB6VHlSb2kyNnJCYzZBLW9hazFFZm43MGtpYWhqd1VqLXZLeElIa0xLWElQeXhNaVpmVUppbFMySm5peDc2UnE3WjJpWDV0OGRHOW9qZ1Z4NlByN2QtUjBueXctalZseERMMEh1cjFnTFZKUWV6V05rM0FiV041NjNPbG1PenN1bHhjMzNKbnc?oc=5",
       "published": "2026-12-25T01:03:49+00:00"
-    },
-    {
-      "source": "ASX",
-      "via": "Google News index",
-      "title": "ASX Cobalt Stocks: 5 Biggest Companies in 2026 - Investing News Network",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1odlI5X01yYnhzc2NBTmIyaEJTVlBlVVhieEF5eUYwR1laNTR1dVAzZ3BSOHVoWG80R3Q3bTVteDJqaGR3cXg4ck1KOWtHUmJfNmk2cHNaQzdRMkVpSUUwR0xn?oc=5",
-      "published": "2026-12-24T18:45:00+00:00"
-    },
-    {
-      "source": "AFR",
-      "via": "Google News index",
-      "title": "Fortescue gets serious about building its own Pilbara data centres - AFR",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUE2eXhnUURYeHhxYVd6UHpSdW53cXRqZmlJcGFfRWFIVjhBZ29vMkIzQVNsX2NCbkRZVVppcXg1NUY1Y09mbHpXc2YwVURaT19VYU8yeDY4V29DVWhJMkIzYnVVZTRZWW5MRFRXTnc0dzgzU1U3VlRyRnhjcm55LXd3SGltaElhTENTTjNjalRnblZaM21vZHhaNHQ0d2x6WHRNWXhTZ2VCdW9lOHlQWUdteGkySTVWOGFr?oc=5",
-      "published": "2026-12-24T18:00:00+00:00"
-    },
-    {
-      "source": "AFR",
-      "via": "Google News index",
-      "title": "A crazy prediction about turning off the internet starts sounding sane - AFR",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2EyRzFMeVcwelRqMTZZNTdXV003SjlBaUs4LVIxZlN4VVNWd1hJM0RuMFk1eGhCVGlMNWxQYTN3eGVqUVp0QmUzZ1hyLVMtcGNWZUF1TTBPSEtOSElGeU9GTk8yU1ZUcHJSTWRhUVRaby1iOENOWDdwRlBkVk1EZUo4YUloVTMtSmRDbzEwSUxhOWNMZWFhNEdMcVJfWWMtUmp0MVZZR2pFa0RiSU5LMkk3bHh4Wm1K?oc=5",
-      "published": "2026-12-24T18:00:00+00:00"
     }
   ],
   "source_errors": [
@@ -165,7 +165,7 @@
     {
       "source": "AFR",
       "via": "Google News index",
-      "count": 98
+      "count": 92
     },
     {
       "source": "ASX",
@@ -175,7 +175,7 @@
     {
       "source": "News",
       "via": "Google News index",
-      "count": 48
+      "count": 45
     }
   ],
   "note": "Public RSS/index links only; not an official licensed ASX/AFR feed. Titles are not verified facts."
